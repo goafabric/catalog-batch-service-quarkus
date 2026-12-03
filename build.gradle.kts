@@ -10,14 +10,14 @@ val dockerRegistry = "goafabric"
 plugins {
 	java
 	jacoco
-	id("io.quarkus") version "3.40.2"
-	id("net.researchgate.release") version "3.2.0"
-	id("org.sonarqube") version "7.6.0.18749"
+	id("io.quarkus") version "4.0.1"
+	id("net.researchgate.release") version "3.1.0"
+	id("org.sonarqube") version "7.4.0.8496"
 
-	kotlin("jvm") version "2.4.21"
-	kotlin("plugin.jpa") version "2.4.21"
-	kotlin("plugin.allopen") version "2.4.21"
-	kotlin("kapt") version "2.4.21"
+	kotlin("jvm") version "2.4.10"
+	kotlin("plugin.jpa") version "2.4.10"
+	kotlin("plugin.allopen") version "2.4.10"
+	kotlin("kapt") version "2.4.10"
 }
 
 repositories {
@@ -35,12 +35,12 @@ dependencies {
 		kapt("org.mapstruct:mapstruct-processor:1.6.3")
 
 		testImplementation("org.assertj:assertj-core:3.27.7")
-		testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
-		testImplementation("org.mockito.kotlin:mockito-kotlin:6.4.0")
+		testImplementation("com.tngtech.archunit:archunit-junit5:1.5.0")
+		testImplementation("org.mockito.kotlin:mockito-kotlin:6.3.0")
 	}
 
-	kapt(enforcedPlatform("io.quarkus:quarkus-bom:3.40.2"))
-	implementation(enforcedPlatform("io.quarkus:quarkus-bom:3.40.2"))
+	kapt(enforcedPlatform("io.quarkus:quarkus-bom:4.0.1"))
+	implementation(enforcedPlatform("io.quarkus:quarkus-bom:4.0.1"))
 }
 
 dependencies {
@@ -70,7 +70,7 @@ dependencies {
 	kapt("io.quarkus:quarkus-data-processor")
 
 	//jberet
-	implementation("io.quarkiverse.jberet:quarkus-jberet:2.11.0")
+	implementation("io.quarkiverse.jberet:quarkus-jberet:3.0.0")
 
 	//jib
 	implementation("io.quarkus:quarkus-container-image-jib")
@@ -81,7 +81,7 @@ dependencies {
 
 	//kotlin
 	implementation("io.quarkus:quarkus-kotlin")
-	implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
+	implementation("tools.jackson.module:jackson-module-kotlin")
 
 	//h2
 	runtimeOnly("com.h2database:h2")
