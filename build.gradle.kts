@@ -11,13 +11,13 @@ plugins {
 	java
 	jacoco
 	id("io.quarkus") version "4.0.1"
-	id("net.researchgate.release") version "3.1.0"
-	id("org.sonarqube") version "7.4.0.8496"
+	id("net.researchgate.release") version "3.2.0"
+	id("org.sonarqube") version "7.6.0.18749"
 
-	kotlin("jvm") version "2.4.10"
-	kotlin("plugin.jpa") version "2.4.10"
-	kotlin("plugin.allopen") version "2.4.10"
-	kotlin("kapt") version "2.4.10"
+	kotlin("jvm") version "2.5.0"
+	kotlin("plugin.jpa") version "2.5.0"
+	kotlin("plugin.allopen") version "2.5.0"
+	kotlin("kapt") version "2.5.0"
 }
 
 repositories {
@@ -35,8 +35,8 @@ dependencies {
 		kapt("org.mapstruct:mapstruct-processor:1.6.3")
 
 		testImplementation("org.assertj:assertj-core:3.27.7")
-		testImplementation("com.tngtech.archunit:archunit-junit5:1.5.0")
-		testImplementation("org.mockito.kotlin:mockito-kotlin:6.3.0")
+		testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
+		testImplementation("org.mockito.kotlin:mockito-kotlin:6.4.0")
 	}
 
 	kapt(enforcedPlatform("io.quarkus:quarkus-bom:4.0.1"))
