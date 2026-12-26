@@ -26,13 +26,13 @@ repositories {
 
 dependencies {
 	constraints {
-		annotationProcessor("org.mapstruct:mapstruct-processor:1.6.3")
-		implementation("org.mapstruct:mapstruct:1.6.3")
+		annotationProcessor("org.mapstruct:mapstruct-processor:1.7.0")
+		implementation("org.mapstruct:mapstruct:1.7.0")
 		implementation("io.quarkiverse.azureservices:quarkus-azure-storage-blob:2.0.0")
 		implementation("io.quarkiverse.jberet:quarkus-jberet")
 
 
-		kapt("org.mapstruct:mapstruct-processor:1.6.3")
+		kapt("org.mapstruct:mapstruct-processor:1.7.0")
 
 		testImplementation("org.assertj:assertj-core:3.27.7")
 		testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
